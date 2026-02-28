@@ -1,0 +1,55 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  transition: 0.3s; /* smooth theme transition */
+}
+
+/* Task 5: Dark Mode Class */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.main-card {
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  color: #333; /* Default text color */
+}
+
+body.dark-mode .main-card {
+  background: #2d2d2d;
+  color: white;
+  border-color: #444;
+}
+
+.control-group {
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+#removeBtn,
+#clearAllBtn {
+  background-color: #dc3545;
+}
